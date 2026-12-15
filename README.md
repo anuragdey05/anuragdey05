@@ -1,6 +1,6 @@
 A creative working at the intersection of web, finance, engineering, and AI.
 
-Final-year student at Ashoka University and web developer at [Ishara Studio](https://isharaastudio.com/). I build full-stack web apps, small tools that save people time, and the odd thing that's just fun.
+Final-year student at Ashoka University. I build full-stack web apps, small tools that save people time, and the odd thing that's just fun.
 
 <a href="https://open.spotify.com/playlist/6ehfQCEAurnAGWjCpe0Zpl">
   <picture>
